@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crack A Fold - Fake Cracked Screen Prank for Foldable Phones</title>
-<meta name="description" content="Crack A Fold is a prank app for foldable Android phones. Hand it over, they fold it, and the screen seems to crack. Nothing is damaged. No ads.">
+<meta name="description" content="Crack A Fold is a prank app for foldable Android phones: they fold it, the screen seems to crack along the hinge. Nothing is damaged. No ads, paid once.">
 <link rel="canonical" href="https://crackafold.kalmarium.com/">
 <meta property="og:title" content="Crack A Fold - Fake Cracked Screen Prank for Foldable Phones">
-<meta property="og:description" content="Crack A Fold is a prank app for foldable Android phones. Hand it over, they fold it, and the screen seems to crack. Nothing is damaged. No ads.">
+<meta property="og:description" content="Crack A Fold is a prank app for foldable Android phones: they fold it, the screen seems to crack along the hinge. Nothing is damaged. No ads, paid once.">
 <meta property="og:image" content="https://crackafold.kalmarium.com/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,17 +17,35 @@
 <meta property="og:site_name" content="Crack A Fold">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Crack A Fold - Fake Cracked Screen Prank for Foldable Phones">
-<meta name="twitter:description" content="Crack A Fold is a prank app for foldable Android phones. Hand it over, they fold it, and the screen seems to crack. Nothing is damaged. No ads.">
+<meta name="twitter:description" content="Crack A Fold is a prank app for foldable Android phones: they fold it, the screen seems to crack along the hinge. Nothing is damaged. No ads, paid once.">
 <meta name="twitter:image" content="https://crackafold.kalmarium.com/og-image.jpg">
 <link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#0E1113">
+<meta property="og:locale" content="en_US">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
  "@type": "MobileApplication",
+ "@id": "https://crackafold.kalmarium.com/#app",
  "name": "Crack A Fold",
- "operatingSystem": "Android",
+ "operatingSystem": "Android 11 or newer",
  "applicationCategory": "EntertainmentApplication",
  "description": "A prank app for foldable Android phones: when the phone is folded, the screen shows a fake crack on the phone's own crease with a generated crack sound and a haptic jolt. Nothing is damaged. No ads, no data collected.",
+ "featureList": [
+  "Fake crack drawn on the phone's own crease, with the hinge position measured on the device",
+  "Foldable-style failures: hairline crease crack, black line down the fold, spreading black ink, dead half, stuck green and white pixel lines",
+  "Crack sounds generated on the spot, so it never sounds the same twice",
+  "Works over anything on screen, or over a screenshot of the home screen",
+  "Only the inner screen breaks; the cover screen stays fine",
+  "Repair by tapping the four corners, from the notification or with an auto-repair timer"
+ ],
+ "screenshot": [
+  "https://crackafold.kalmarium.com/img/ink-bleed.jpg",
+  "https://crackafold.kalmarium.com/img/crease-line.jpg",
+  "https://crackafold.kalmarium.com/img/app-settings.jpg",
+  "https://crackafold.kalmarium.com/img/app-damage.jpg"
+ ],
  "offers": {
   "@type": "Offer",
   "price": "1.99",
@@ -59,10 +77,18 @@
   },
   {
    "@type": "Question",
-   "name": "Which phones does it work on?",
+   "name": "Which phones and which Android version does it need?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It works best on book-style foldables such as the Galaxy Z Fold, Pixel Fold, OnePlus Open and Honor Magic V, and on flip phones such as the Galaxy Z Flip and Motorola Razr. On regular phones a quick twist triggers a demo."
+    "text": "It is built for book-style foldable phones and flip phones that have a hinge angle sensor, and it needs Android 11 or newer."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does it work on a regular phone?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "There is no hinge to fold, so a quick twist of the phone triggers a demo instead."
    }
   },
   {
@@ -75,18 +101,18 @@
   },
   {
    "@type": "Question",
-   "name": "Does it show ads or collect data?",
+   "name": "Why does it ask to display over other apps, and what does it collect?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "No. Crack A Fold is a paid app with no ads, no accounts, no analytics and no internet connection. Everything happens on your phone."
+    "text": "That permission lets the app draw the fake crack on top of whatever is on screen; it only draws and cannot read what other apps show. The optional screenshot mode asks Android for screen capture once and keeps one picture privately in the app until you tap Remove. The app has no ads, no account, no analytics and no internet permission."
    }
   },
   {
    "@type": "Question",
-   "name": "Why does it ask to display over other apps?",
+   "name": "Is it okay to prank people with it?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "That permission lets the app draw the fake crack on top of whatever is on screen. It only draws; it cannot read what other apps show. The optional screenshot mode asks Android for screen capture once, stores one picture privately in the app and deletes it when you tap Remove."
+    "text": "Pranks work when everyone laughs afterwards. Tell them soon, repair the screen at once if someone is upset, and never use it to deceive a repair shop, an insurer, a buyer or a seller."
    }
   }
  ]
@@ -98,7 +124,8 @@
   body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
   main { max-width:880px; margin:0 auto; padding:28px 16px 64px; }
   img.hero { width:100%; height:auto; border-radius:18px; display:block; }
-  h1 { font-size:2.6rem; line-height:1.1; margin:28px 0 4px; letter-spacing:-0.02em; }
+  h1 { font-size:2.6rem; line-height:1.1; margin:28px 0 8px; letter-spacing:-0.02em; }
+  h1 span { display:block; margin-top:6px; color:var(--accent); font-size:1.25rem; line-height:1.35; letter-spacing:0; font-weight:600; }
   h2 { font-size:1.5rem; line-height:1.25; margin:38px 0 10px; }
   h3 { font-size:1.05rem; margin:0 0 4px; color:var(--teal); }
   .tag { color:var(--accent); font-size:1.2rem; margin:0 0 18px; }
@@ -106,8 +133,11 @@
   .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px; }
   .card p { margin:0; }
   .cta { display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin:20px 0 8px; }
-  .badge { display:inline-block; line-height:0; border-radius:10px; }
-  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .play-badge { display:inline-block; line-height:0; }
+  .guides { list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; }
+  .guides a { font-weight:600; }
+  .guides p { margin:2px 0 0; color:var(--muted); font-size:.95rem; }
+  .cta2 { margin:26px 0 0; }
   .note { color:var(--muted); font-size:.95rem; margin:0; max-width:34em; }
   .shots { list-style:none; padding:0; margin:14px 0; display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
   .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); display:block; }
@@ -126,16 +156,16 @@
 <main>
 <header>
 <img class="hero" src="feature.jpg" width="1024" height="500" alt="A foldable phone with a cracked crease">
-<h1>Crack A Fold</h1>
+<h1>Crack A Fold: <span>the fake cracked screen prank for foldable phones</span></h1>
 <p class="tag">Hand it over. Let them fold it. Watch their face.</p>
 <p>Crack A Fold is a prank for foldable Android phones. Arm it, hand your phone to a friend, and the moment they fold it they hear a sharp crack, feel a jolt, and the big screen shows a broken crease. Nothing is actually damaged.</p>
 <div class="cta">
-<a class="badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.crackafold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" aria-label="Get it on Google Play"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 54" width="180" height="54" aria-hidden="true" focusable="false"><rect x="1" y="1" width="178" height="52" rx="9" fill="#000" stroke="#8C9AA3" stroke-width="1.5"/><path d="M14 11 L14 43 L32 27 Z" fill="#2EC4B6"/><path d="M14 11 L32 27 L38 21 Z" fill="#8FD8FF"/><path d="M14 43 L32 27 L38 33 Z" fill="#FFB020"/><text x="46" y="21" fill="#fff" font-family="system-ui,Arial,sans-serif" font-size="10" letter-spacing="1">GET IT ON</text><text x="46" y="40" fill="#fff" font-family="system-ui,Arial,sans-serif" font-size="19" font-weight="600">Google Play</text></svg><span class="sr">Get it on Google Play</span></a>
+<a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.crackafold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero" rel="noopener" aria-label="Get it on Google Play: Crack A Fold"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto"></a>
 <p class="note">Available on Google Play. A paid app with a one-time price of about EUR 1.99 (it varies by country), no ads, no in-app purchases.</p>
 </div>
 </header>
 
-<h2>What the prank does</h2>
+<h2>What the foldable phone prank does</h2>
 <div class="grid">
 <div class="card"><h3>It breaks on your phone's own crease</h3><p>The hinge position is measured on your device, so the crack lands exactly on the fold line.</p></div>
 <div class="card"><h3>Real foldable failure looks</h3><p>Hairline crease crack, a black line down the fold, spreading black ink, a dead half, or stuck green and white pixel lines. Pick one or let it surprise you.</p></div>
@@ -154,14 +184,23 @@
 </ul>
 
 <h2>Which phones does it work on?</h2>
-<p>It works best on book-style foldables (Galaxy Z Fold, Pixel Fold, OnePlus Open, Honor Magic V) and flip phones (Galaxy Z Flip, Motorola Razr). On regular phones a quick twist triggers a demo.</p>
+<p>Built for book-style foldable phones and flip phones that have a hinge angle sensor. Needs Android 11 or newer. On a regular phone a quick twist triggers a demo. <a href="hinge-angle-sensor.html">How the hinge angle sensor works</a>.</p>
+
+<h2>Guides</h2>
+<ul class="guides">
+<li><a href="foldable-phone-prank-ideas.html">Foldable phone prank ideas that end with a laugh</a><p>Three harmless ways to use the fake cracked screen, how to set the trap and how to repair it at once.</p></li>
+<li><a href="hinge-angle-sensor.html">How the hinge angle sensor on a foldable phone works</a><p>What Android apps can read from the hinge and how Crack A Fold uses it.</p></li>
+</ul>
 
 <h2>Frequently asked questions</h2>
 <details><summary>Does Crack A Fold damage my phone?</summary><p>No. It only draws a fake crack on top of the screen and plays a sound and a short vibration. Nothing is damaged and no settings are changed.</p></details>
-<details><summary>Which phones does it work on?</summary><p>It works best on book-style foldables such as the Galaxy Z Fold, Pixel Fold, OnePlus Open and Honor Magic V, and on flip phones such as the Galaxy Z Flip and Motorola Razr. On regular phones a quick twist triggers a demo.</p></details>
+<details><summary>Which phones and which Android version does it need?</summary><p>It is built for book-style foldable phones and flip phones that have a hinge angle sensor, and it needs Android 11 or newer.</p></details>
+<details><summary>Does it work on a regular phone?</summary><p>There is no hinge to fold, so a quick twist of the phone triggers a demo instead.</p></details>
 <details><summary>How do I repair the screen?</summary><p>Tap the four corners of the screen, use the notification, or set an auto-repair timer before you hand the phone over.</p></details>
-<details><summary>Does it show ads or collect data?</summary><p>No. Crack A Fold is a paid app with no ads, no accounts, no analytics and no internet connection. Everything happens on your phone.</p></details>
-<details><summary>Why does it ask to display over other apps?</summary><p>That permission lets the app draw the fake crack on top of whatever is on screen. It only draws; it cannot read what other apps show. The optional screenshot mode asks Android for screen capture once, stores one picture privately in the app and deletes it when you tap Remove.</p></details>
+<details><summary>Why does it ask to display over other apps, and what does it collect?</summary><p>That permission lets the app draw the fake crack on top of whatever is on screen; it only draws and cannot read what other apps show. The optional screenshot mode asks Android for screen capture once and keeps one picture privately in the app until you tap Remove. The app has no ads, no account, no analytics and no internet permission.</p></details>
+<details><summary>Is it okay to prank people with it?</summary><p>Pranks work when everyone laughs afterwards. Tell them soon, repair the screen at once if someone is upset, and never use it to deceive a repair shop, an insurer, a buyer or a seller.</p></details>
+
+<p class="cta2"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.crackafold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dbottom" rel="noopener" aria-label="Get it on Google Play: Crack A Fold"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto" loading="lazy"></a></p>
 
 <h2>No ads, no data</h2>
 <p>No ads, no accounts, no data collected and no internet connection. Read the <a href="privacy-policy.html">privacy policy</a>. Questions? <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a></p>

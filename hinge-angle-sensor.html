@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Hinge Angle Sensor Works on a Foldable Phone</title>
+<meta name="description" content="Foldable phones report how far they are opened through a hinge angle sensor. What Android apps can read from it, and how Crack A Fold uses it for a prank.">
+<link rel="canonical" href="https://crackafold.kalmarium.com/hinge-angle-sensor.html">
+<meta name="theme-color" content="#0E1113">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Crack A Fold">
+<meta property="og:title" content="How the Hinge Angle Sensor Works on a Foldable Phone">
+<meta property="og:description" content="Foldable phones report how far they are opened through a hinge angle sensor. What Android apps can read from it, and how Crack A Fold uses it for a prank.">
+<meta property="og:url" content="https://crackafold.kalmarium.com/hinge-angle-sensor.html">
+<meta property="og:image" content="https://crackafold.kalmarium.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A foldable phone with a cracked, shattered crease">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How the Hinge Angle Sensor Works on a Foldable Phone">
+<meta name="twitter:description" content="Foldable phones report how far they are opened through a hinge angle sensor. What Android apps can read from it, and how Crack A Fold uses it for a prank.">
+<meta name="twitter:image" content="https://crackafold.kalmarium.com/og-image.jpg">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://apps.kalmarium.com/#org",
+   "name": "Kalmarium Services",
+   "legalName": "Kalmarium Services B.V.",
+   "alternateName": [
+    "Kalmarium",
+    "Kalmarium Apps"
+   ],
+   "url": "https://apps.kalmarium.com/",
+   "logo": "https://apps.kalmarium.com/brand/dev-icon-512.png",
+   "email": "kalmariumservices@gmail.com",
+   "sameAs": [
+    "https://play.google.com/store/apps/developer?id=Kalmarium+Services",
+    "https://www.youtube.com/@kalmariumservices",
+    "https://kalmarium.com"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://crackafold.kalmarium.com/#website",
+   "name": "Crack A Fold",
+   "url": "https://crackafold.kalmarium.com/",
+   "publisher": {
+    "@id": "https://apps.kalmarium.com/#org"
+   }
+  },
+  {
+   "@type": "Article",
+   "@id": "https://crackafold.kalmarium.com/hinge-angle-sensor.html#article",
+   "headline": "How the Hinge Angle Sensor Works on a Foldable Phone",
+   "description": "Foldable phones report how far they are opened through a hinge angle sensor. What Android apps can read from it, and how Crack A Fold uses it for a prank.",
+   "image": "https://crackafold.kalmarium.com/og-image.jpg",
+   "datePublished": "2026-11-26",
+   "dateModified": "2026-11-26",
+   "inLanguage": "en",
+   "author": {
+    "@id": "https://apps.kalmarium.com/#org"
+   },
+   "publisher": {
+    "@id": "https://apps.kalmarium.com/#org"
+   },
+   "isPartOf": {
+    "@id": "https://crackafold.kalmarium.com/#website"
+   },
+   "mainEntityOfPage": "https://crackafold.kalmarium.com/hinge-angle-sensor.html"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Crack A Fold",
+     "item": "https://crackafold.kalmarium.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "How the hinge angle sensor on a foldable phone works",
+     "item": "https://crackafold.kalmarium.com/hinge-angle-sensor.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does every foldable phone have a hinge angle sensor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Android defines the sensor type from Android 11, but whether a particular phone exposes it to apps depends on the phone. On a phone without it, the app falls back to a twist that triggers a demo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What angle counts as closed or open?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "In the app, 0 degrees is closed and 180 degrees is flat. A close registers below 105 degrees after being open, and an open registers at 168 degrees after being folded."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the app store my hinge readings?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The readings are used live and are not stored or sent anywhere. The app has no internet permission."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  :root { --bg:#0E1113; --text:#E9EEF0; --muted:#9AA7AF; --card:#171D21; --line:#2A343A; --accent:#FFB020; --teal:#2EC4B6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:28px 16px 64px; }
+  img.hero { width:100%; height:auto; border-radius:18px; display:block; }
+  h1 { font-size:2.6rem; line-height:1.1; margin:28px 0 8px; letter-spacing:-0.02em; }
+  h1 span { display:block; margin-top:6px; color:var(--accent); font-size:1.25rem; line-height:1.35; letter-spacing:0; font-weight:600; }
+  h2 { font-size:1.5rem; line-height:1.25; margin:38px 0 10px; }
+  h3 { font-size:1.05rem; margin:0 0 4px; color:var(--teal); }
+  .tag { color:var(--accent); font-size:1.2rem; margin:0 0 18px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin:14px 0; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px; }
+  .card p { margin:0; }
+  .cta { display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin:20px 0 8px; }
+  .play-badge { display:inline-block; line-height:0; }
+  .guides { list-style:none; padding:0; margin:12px 0 0; display:grid; gap:12px; }
+  .guides a { font-weight:600; }
+  .guides p { margin:2px 0 0; color:var(--muted); font-size:.95rem; }
+  .cta2 { margin:26px 0 0; }
+  .note { color:var(--muted); font-size:.95rem; margin:0; max-width:34em; }
+  .shots { list-style:none; padding:0; margin:14px 0; display:grid; grid-template-columns:repeat(2,1fr); gap:12px; }
+  .shots img { width:100%; height:auto; border-radius:14px; border:1px solid var(--line); display:block; }
+  @media (min-width:700px) { .shots { grid-template-columns:repeat(4,1fr); } }
+  details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:10px 16px; margin:10px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { margin:8px 0 2px; }
+  a { color:var(--accent); }
+  .more ul { list-style:none; padding:0; margin:8px 0 0; display:flex; flex-wrap:wrap; gap:6px 18px; }
+  footer { color:var(--muted); font-size:.92rem; margin-top:40px; border-top:1px solid var(--line); padding-top:20px; }
+  footer h2 { font-size:1rem; margin:0; }
+
+  .topbar { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 14px; margin:0 0 22px; }
+  .topbar .brand { font-weight:600; color:var(--text); text-decoration:none; }
+  .byline { font-size:.85rem; color:var(--muted); }
+  article h1 { font-size:2.1rem; line-height:1.15; font-weight:600; margin:0 0 10px; letter-spacing:-0.01em; }
+  article h2 { margin:30px 0 8px; }
+  article p, article ul, article ol { margin:0 0 14px; }
+  article ul, article ol { padding-left:1.3em; }
+  article li { margin:0 0 6px; }
+  p.lead { color:var(--muted); font-size:1.1rem; margin:0 0 18px; }
+  figure.shot { margin:20px 0; text-align:center; }
+  figure.shot img { width:100%; max-width:280px; height:auto; border-radius:14px; border:1px solid var(--line); }
+  figure.shot figcaption { color:var(--muted); font-size:.9rem; margin-top:6px; }
+  .play-badge { display:inline-block; line-height:0; }
+  .cta { margin:6px 0 10px; }
+  .related { margin-top:26px; }
+
+</style>
+<script defer src="https://overwatch.kalmarium.com/h.js" data-app="crack-a-fold"></script>
+</head>
+<body>
+<main>
+<div class="topbar"><a class="brand" href="/">Crack A Fold</a><a class="byline" href="https://apps.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=byline">By Kalmarium Services</a></div>
+<article>
+<h1>How the hinge angle sensor on a foldable phone works</h1>
+<p class="lead">Foldable phones know how far they are opened. A hinge angle sensor reports the angle between the two halves of the phone to apps that ask for it. This page explains what Android says about that sensor and how Crack A Fold turns the readings into a fake crack.</p>
+<p class="cta"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.crackafold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhinge-angle-sensor" rel="noopener" aria-label="Get it on Google Play: Crack A Fold"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto"></a></p>
+<h2>What the sensor is</h2>
+<p>Android's public sensor API includes a hinge angle sensor type, available from Android 11. It reports the angle between two parts of the device in degrees, from 0 to 360, and it reports a new value when the hinge moves. This is why Crack A Fold needs Android 11 or newer.</p>
+
+<h2>Reading the angle</h2>
+<p>In Crack A Fold the angle is read like this: 0 degrees means closed and 180 degrees means opened flat. Android also offers a higher-level view through the Jetpack WindowManager library, which describes the fold, including where it sits on the screen and whether the device is flat or half-opened. Because the angle is just a number, a fold is the number dropping: a flat phone reads about 180 degrees and a closed book-style phone reads close to 0. Flip phones fold differently, but the idea is the same: the angle between the two halves.</p>
+
+<figure class="shot"><img src="img/crease-line.jpg" width="432" height="768" alt="Crack A Fold screenshot: a black line cracking down the exact crease of the phone" loading="lazy"><figcaption>The fake crack is drawn along the crease that the app has worked out.</figcaption></figure>
+
+<h2>From angle to fake crack</h2>
+<p>Raw angles wobble, so the app does not react to a single reading. It uses two thresholds and a small state machine:</p>
+<ul>
+<li>After the phone has been open, a close is registered when the angle falls below 105 degrees.</li>
+<li>After it has been folded, an open is registered when the angle reaches 168 degrees.</li>
+<li>Bending the phone back past 190 degrees counts as open.</li>
+</ul>
+<p>Using different thresholds for closing and opening is called hysteresis. It stops one wobble near a single angle from counting as two folds. This is what lets you set the prank to break on the 1st to the 5th fold.</p>
+<p>Where the crack is drawn is a separate question. The app learns the crease from Jetpack WindowManager while it is open on the big screen, and otherwise guesses it from the shape of the screen.</p>
+
+<h2>Phones without the sensor</h2>
+<p>An app can only read what the phone and its software expose. On a phone without a hinge sensor, Crack A Fold uses a fallback: a sharp twist of the whole phone triggers a demo. This page does not list phone models.</p>
+
+<h2>Privacy</h2>
+<p>The sensor readings are used live to time the prank. They are not stored or sent anywhere, and the app has no internet permission.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>Does every foldable phone have a hinge angle sensor?</summary><p>Android defines the sensor type from Android 11, but whether a particular phone exposes it to apps depends on the phone. On a phone without it, the app falls back to a twist that triggers a demo.</p></details>
+<details><summary>What angle counts as closed or open?</summary><p>In the app, 0 degrees is closed and 180 degrees is flat. A close registers below 105 degrees after being open, and an open registers at 168 degrees after being folded.</p></details>
+<details><summary>Does the app store my hinge readings?</summary><p>No. The readings are used live and are not stored or sent anywhere. The app has no internet permission.</p></details>
+<p class="cta" style="margin-top:22px"><a class="play-badge" href="https://play.google.com/store/apps/details?id=com.kalmarium.crackafold&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhinge-angle-sensor" rel="noopener" aria-label="Get it on Google Play: Crack A Fold"><img src="img/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" style="width:200px;height:auto" loading="lazy"></a></p>
+<div class="related">
+<h2>More guides</h2>
+<ul>
+<li><a href="foldable-phone-prank-ideas.html">Foldable phone prank ideas that end with a laugh</a></li>
+</ul>
+</div>
+</article>
+<footer>
+<nav class="more" aria-label="More from Kalmarium">
+<h2>More from Kalmarium</h2>
+<ul>
+<li><a href="https://apps.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer">All Kalmarium apps</a></li>
+<li><a href="https://knowdrop.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Knowdrop: daily trivia quiz</a></li>
+<li><a href="https://mahjong365.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Mahjong365: mahjong solitaire with large tiles</a></li>
+<li><a href="https://tankageddon.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Tankageddon: offline tank shooter</a></li>
+<li><a href="https://lingua.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Lingua Pairs: word memory game for languages</a></li>
+<li><a href="https://bilingua.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Bilingua Reader: bilingual EPUB and PDF reader</a></li>
+<li><a href="https://prep4cert.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Prep 4 Cert: Microsoft exam practice questions</a></li>
+<li><a href="https://netcheck.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Ultimate Network Troubleshooter: WiFi analyzer and network tools</a></li>
+<li><a href="https://intercom.kalmarium.com/?utm_source=crack-a-fold&amp;utm_medium=footer&amp;utm_campaign=sister">Lazy Intercom: family intercom for Android</a></li>
+</ul>
+</nav>
+<p><a href="/privacy-policy.html">Privacy policy</a> &middot; Support: <a href="mailto:kalmariumservices@gmail.com">kalmariumservices@gmail.com</a></p>
+<p>&copy; 2026 Kalmarium Services B.V., Almere, the Netherlands.</p>
+<p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+</main>
+</body>
+</html>
